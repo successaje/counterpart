@@ -28,8 +28,8 @@
     "demo:video": "node scripts/video/record.mjs"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.4",
-    "@types/node": "^24.0.0",
+    "@biomejs/biome": "^2.6.9",
+    "@types/node": "^24.19.4",
     "typescript": "^5.9.3",
     "vitest": "^3.2.7"
   },
