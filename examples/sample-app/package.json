@@ -15,7 +15,7 @@
     "cachekit-s3": "workspace:*"
   },
   "devDependencies": {
-    "@types/node": "^24.0.0",
+    "@types/node": "^24.19.4",
     "vitest": "^3.2.7"
   }
 }
